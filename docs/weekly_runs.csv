@@ -2,3 +2,4 @@ run_date,trigger,status,minutes,filings_read,credits_spent,companies_with_postin
 2026-11-18,workflow_dispatch,success,13.4,1347,2,2,2,1,1,0,,1,1,6,,,https://github.com/LixinTu/signal-pipeline/actions/runs/44243096148
 2026-11-18,workflow_dispatch,success,1.4,1347,0,2,2,1,1,0,,0,2,35,0,0,https://github.com/LixinTu/signal-pipeline/actions/runs/44280321386
 2026-11-24,schedule,success,5.1,1400,13,14,14,3,11,1,12,11,3,46,3,3,https://github.com/LixinTu/signal-pipeline/actions/runs/45309417612
+2026-12-01,schedule,success,14.1,1364,12,12,12,2,10,1,,9,3,9,3,3,https://github.com/LixinTu/signal-pipeline/actions/runs/46584144857
